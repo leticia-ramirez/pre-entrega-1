@@ -85,7 +85,15 @@ Cada servicio contiene las siguientes propiedades:
 
 La clase `ServiceManager` administra el array de servicios y proporciona los siguientes métodos:
 
-### 1. addService(serviceData)
+### 1. getServices()
+
+Devuelve todos los servicios
+
+```javascript
+manager.getServices();
+```
+
+### 2. addService(serviceData)
 
 Agrega un nuevo servicio al array.
 
@@ -103,7 +111,7 @@ manager.addService({
 });
 ```
 
-### 2. getServiceById(id)
+### 3. getServiceById(id)
 
 Busca y devuelve un servicio según su identificador. Si no existe, lanza un error.
 
@@ -111,7 +119,7 @@ Busca y devuelve un servicio según su identificador. Si no existe, lanza un err
 manager.getServiceById(1);
 ```
 
-### 3. updateService(id, updatedData)
+### 4. updateService(id, updatedData)
 
 Actualiza las propiedades de un servicio existente según su ID. Permite modificar parcialmente sus datos.
 
@@ -122,7 +130,7 @@ manager.updateService(1, {
 });
 ```
 
-### 4. deleteService(id)
+### 5. deleteService(id)
 
 Elimina un servicio del array según su ID y devuelve el objeto eliminado.
 
@@ -130,15 +138,19 @@ Elimina un servicio del array según su ID y devuelve el objeto eliminado.
 manager.deleteService(1);
 ```
 
-### 5. getServicesAvailable()
+### 6. getServicesAvailable(true || false)
 
-Devuelve un array con todos los servicios que tienen `available: true`.
+Devuelve un array con todos los servicios que tienen `available: true` o `available: false`.
 
 ```javascript
-manager.getServicesAvailable();
+manager.getServicesAvailable(true);
 ```
 
-### 6. getServicesByProfessional(professional)
+```javascript
+manager.getServicesAvailable(false);
+```
+
+### 7. getServicesByProfessional(professional)
 
 Devuelve los servicios asociados a un profesional determinado.
 
@@ -146,7 +158,7 @@ Devuelve los servicios asociados a un profesional determinado.
 manager.getServicesByProfessional("María");
 ```
 
-### 7. getServicesByCategory(category)
+### 8. getServicesByCategory(category)
 
 Devuelve los servicios que pertenecen a una categoría específica.
 
