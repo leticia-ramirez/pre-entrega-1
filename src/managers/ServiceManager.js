@@ -11,12 +11,12 @@ export class ServiceManager {
   getServiceById(id) {
     const service = this.services.find((service) => service.id === id);
 
-    if(!service){
-        throw new Error("El Servicio no existe");
+    if (!service) {
+      throw new Error("El Servicio no existe");
     }
 
     return service;
-}
+  }
 
   getServicesByCategory(category) {
     let servicesByCategory = [];
@@ -38,10 +38,18 @@ export class ServiceManager {
       "price",
       "category",
       "available",
-      "professional"
+      "professional",
     ];
 
-    const validations = ["string", "string", "number", "number", "string", "boolean", "string"];
+    const validations = [
+      "string",
+      "string",
+      "number",
+      "number",
+      "string",
+      "boolean",
+      "string",
+    ];
 
     let i = 0;
     for (const field of requiredFields) {
@@ -49,24 +57,26 @@ export class ServiceManager {
         throw new Error(`Falta el campo ${field}`);
       }
 
-      if(typeof serviceData[field] !== validations[i]){
-        throw new Error (`El campo ${field} debe ser de tipo ${validations[field]}`);
+      if (typeof serviceData[field] !== validations[i]) {
+        throw new Error(
+          `El campo ${field} debe ser de tipo ${validations[field]}`,
+        );
       }
 
       i++;
     }
 
-    if(serviceData.duration <= 0){
-        throw new Error("La duracion debe ser mayor a 0")
+    if (serviceData.duration <= 0) {
+      throw new Error("La duracion debe ser mayor a 0");
     }
 
-    if(serviceData.price <= 0){
-        throw new Error("El precio debe ser mayor a 0")
+    if (serviceData.price <= 0) {
+      throw new Error("El precio debe ser mayor a 0");
     }
 
     const newService = {
-      ...serviceData,
       id: this.nextId,
+      ...serviceData,
     };
 
     this.services.push(newService);
@@ -76,24 +86,28 @@ export class ServiceManager {
   }
 
   updateService(id, updatedData) {
-    const serviceIndex = this.services.findIndex((service) => service.id === id);
+    const serviceIndex = this.services.findIndex(
+      (service) => service.id === id,
+    );
 
-    if(serviceIndex === -1){
-        throw new Error("Servicio no encontrado");
+    if (serviceIndex === -1) {
+      throw new Error("Servicio no encontrado");
     }
 
     const update = {
-        ...this.services[serviceIndex],
-        ...updatedData
-    }
+      ...this.services[serviceIndex],
+      ...updatedData,
+    };
 
-    this.services.splice(serviceIndex, 1, update)
+    this.services.splice(serviceIndex, 1, update);
 
-    return update
+    return update;
   }
 
   deleteService(id) {
-    const serviceIndex = this.services.findIndex((service) => service.id === id);
+    const serviceIndex = this.services.findIndex(
+      (service) => service.id === id,
+    );
     const removedElement = null;
 
     if (serviceIndex != -1) {
@@ -103,17 +117,23 @@ export class ServiceManager {
     return removedElement;
   }
 
-  getServicesAvailable(available){
-    return this.services.filter(service => service.available === available);
+  getServicesAvailable(available) {
+    return this.services.filter((service) => service.available === available);
   }
 
-  getServicesByProfessional(professional){
-    const existProfessional = this.services.some(service => service.professional === professional)
+  getServicesByProfessional(professional) {
+    const existProfessional = this.services.some(
+      (service) => service.professional === professional,
+    );
 
-    if (!existProfessional){
-        throw new Error(`No existe ningun servicio dado por el profesional ${professional}`)
+    if (!existProfessional) {
+      throw new Error(
+        `No existe ningun servicio dado por el profesional ${professional}`,
+      );
     }
-    
-    return this.services.filter(service => service.professional === professional);
+
+    return this.services.filter(
+      (service) => service.professional === professional,
+    );
   }
 }
