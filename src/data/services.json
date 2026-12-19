@@ -1,0 +1,403 @@
+
+[
+  {
+    "id": 1,
+    "name": "Limpieza facial profunda",
+    "description": "Limpieza facial con exfoliación, extracción de impurezas e hidratación.",
+    "duration": 75,
+    "price": 25000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 2,
+    "name": "Limpieza facial básica",
+    "description": "Limpieza superficial para eliminar impurezas y residuos de la piel.",
+    "duration": 45,
+    "price": 18000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 3,
+    "name": "Hidratación facial",
+    "description": "Tratamiento hidratante para mejorar la suavidad y luminosidad de la piel.",
+    "duration": 45,
+    "price": 20000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 4,
+    "name": "Peeling facial",
+    "description": "Exfoliación estética para mejorar la textura y apariencia de la piel.",
+    "duration": 60,
+    "price": 30000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 5,
+    "name": "Tratamiento facial nutritivo",
+    "description": "Aplicación de productos nutritivos para mejorar el aspecto de la piel.",
+    "duration": 50,
+    "price": 22000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 6,
+    "name": "Mascarilla facial hidratante",
+    "description": "Aplicación de mascarilla para aportar hidratación y suavidad.",
+    "duration": 30,
+    "price": 12000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 7,
+    "name": "Tratamiento facial iluminador",
+    "description": "Tratamiento cosmético para mejorar la luminosidad y uniformidad de la piel.",
+    "duration": 60,
+    "price": 28000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 8,
+    "name": "Tratamiento para piel grasa",
+    "description": "Rutina facial de limpieza y cuidado para pieles con exceso de oleosidad.",
+    "duration": 60,
+    "price": 26000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 9,
+    "name": "Tratamiento para piel sensible",
+    "description": "Cuidado facial suave con productos específicos para pieles sensibles.",
+    "duration": 50,
+    "price": 24000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 10,
+    "name": "Exfoliación facial",
+    "description": "Exfoliación cosmética para retirar células superficiales de la piel.",
+    "duration": 35,
+    "price": 15000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 11,
+    "name": "Masaje facial",
+    "description": "Masaje relajante en rostro y cuello para favorecer el bienestar.",
+    "duration": 30,
+    "price": 15000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 12,
+    "name": "Drenaje facial",
+    "description": "Masaje facial con movimientos suaves orientados al drenaje linfático.",
+    "duration": 40,
+    "price": 18000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 13,
+    "name": "Tratamiento facial antiedad",
+    "description": "Rutina cosmética para mejorar la apariencia de líneas de expresión.",
+    "duration": 60,
+    "price": 32000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 14,
+    "name": "Radiofrecuencia facial",
+    "description": "Tratamiento estético con aparatología para mejorar la apariencia de la piel.",
+    "duration": 45,
+    "price": 30000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 15,
+    "name": "Higiene facial con vapor",
+    "description": "Limpieza facial complementada con vapor para preparar la piel.",
+    "duration": 60,
+    "price": 23000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 16,
+    "name": "Tratamiento para contorno de ojos",
+    "description": "Cuidado cosmético de la zona del contorno de ojos.",
+    "duration": 30,
+    "price": 16000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 17,
+    "name": "Microdermoabrasión",
+    "description": "Exfoliación mecánica superficial para mejorar la textura de la piel.",
+    "duration": 45,
+    "price": 32000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 18,
+    "name": "Dermaplaning",
+    "description": "Exfoliación superficial mediante técnica de dermaplaning.",
+    "duration": 45,
+    "price": 28000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 19,
+    "name": "Tratamiento facial calmante",
+    "description": "Aplicación de productos cosméticos para aportar confort a la piel.",
+    "duration": 45,
+    "price": 20000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Valentina"
+  },
+  {
+    "id": 20,
+    "name": "Ritual facial completo",
+    "description": "Experiencia de cuidado facial con limpieza, exfoliación, mascarilla e hidratación.",
+    "duration": 90,
+    "price": 38000,
+    "category": "Estética facial",
+    "available": true,
+    "professional": "Camila"
+  },
+  {
+    "id": 21,
+    "name": "Masaje relajante",
+    "description": "Masaje corporal completo orientado a la relajación y el bienestar.",
+    "duration": 60,
+    "price": 25000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 22,
+    "name": "Masaje descontracturante",
+    "description": "Masaje enfocado en aliviar tensiones y contracturas musculares.",
+    "duration": 60,
+    "price": 30000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 23,
+    "name": "Masaje con piedras calientes",
+    "description": "Masaje relajante que incorpora piedras calientes.",
+    "duration": 75,
+    "price": 35000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 24,
+    "name": "Masaje de espalda",
+    "description": "Masaje localizado en espalda, cuello y hombros.",
+    "duration": 30,
+    "price": 16000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 25,
+    "name": "Masaje de cuerpo completo",
+    "description": "Masaje integral para favorecer la relajación corporal.",
+    "duration": 90,
+    "price": 38000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 26,
+    "name": "Masaje deportivo",
+    "description": "Masaje orientado a la recuperación y relajación muscular después de la actividad física.",
+    "duration": 60,
+    "price": 32000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 27,
+    "name": "Masaje con aromaterapia",
+    "description": "Masaje relajante acompañado de aceites esenciales aromáticos.",
+    "duration": 60,
+    "price": 28000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 28,
+    "name": "Masaje de piernas",
+    "description": "Masaje localizado en piernas para aliviar la sensación de cansancio.",
+    "duration": 40,
+    "price": 20000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 29,
+    "name": "Masaje cervical",
+    "description": "Masaje localizado en cuello y zona cervical.",
+    "duration": 30,
+    "price": 17000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 30,
+    "name": "Masaje craneal",
+    "description": "Masaje relajante en cuero cabelludo, cabeza y sienes.",
+    "duration": 30,
+    "price": 15000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 31,
+    "name": "Reflexología podal",
+    "description": "Técnica de masaje y presión aplicada en los pies.",
+    "duration": 45,
+    "price": 22000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 32,
+    "name": "Masaje con bambú",
+    "description": "Masaje corporal realizado con elementos de bambú.",
+    "duration": 60,
+    "price": 30000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 33,
+    "name": "Masaje de manos y brazos",
+    "description": "Masaje relajante localizado en manos, muñecas y brazos.",
+    "duration": 30,
+    "price": 14000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 34,
+    "name": "Masaje circulatorio",
+    "description": "Masaje suave orientado a favorecer la circulación superficial.",
+    "duration": 45,
+    "price": 24000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 35,
+    "name": "Drenaje linfático corporal",
+    "description": "Masaje manual suave con maniobras de drenaje linfático.",
+    "duration": 60,
+    "price": 30000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 36,
+    "name": "Masaje con aceites esenciales",
+    "description": "Masaje corporal relajante con aceites aromáticos.",
+    "duration": 60,
+    "price": 27000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 37,
+    "name": "Masaje antiestrés",
+    "description": "Masaje suave enfocado en la relajación y reducción de tensiones.",
+    "duration": 50,
+    "price": 25000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 38,
+    "name": "Masaje de tejido profundo",
+    "description": "Masaje con presión controlada sobre zonas de tensión muscular.",
+    "duration": 60,
+    "price": 33000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  },
+  {
+    "id": 39,
+    "name": "Masaje con compresas calientes",
+    "description": "Masaje relajante complementado con compresas calientes.",
+    "duration": 60,
+    "price": 29000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Lucía"
+  },
+  {
+    "id": 40,
+    "name": "Ritual corporal relajante",
+    "description": "Experiencia de bienestar con masaje corporal y aromaterapia.",
+    "duration": 90,
+    "price": 42000,
+    "category": "Masajes",
+    "available": true,
+    "professional": "Martina"
+  }
+]
